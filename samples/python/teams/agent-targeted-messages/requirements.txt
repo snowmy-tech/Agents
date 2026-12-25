@@ -1,5 +1,5 @@
-aiohttp==3.12.15
-python-dotenv==1.1.1
+aiohttp==3.14.4
+python-dotenv==1.2.2
 microsoft-agents-activity==1.9.0
 microsoft-agents-hosting-core==1.9.0
 microsoft-agents-hosting-aiohttp==1.9.0
