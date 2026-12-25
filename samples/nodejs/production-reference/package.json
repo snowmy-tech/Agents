@@ -18,13 +18,13 @@
   "dependencies": {
     "@azure/identity": "^4.13.2",
     "@azure/monitor-opentelemetry": "1.20.1",
-    "@microsoft/agents-hosting": "^1.8.1",
-    "@microsoft/agents-hosting-storage-blob": "^1.8.1",
+    "@microsoft/agents-hosting": "^1.10.2",
+    "@microsoft/agents-hosting-storage-blob": "^1.10.2",
     "@opentelemetry/api": "1.9.1",
     "express": "^5.2.1"
   },
   "devDependencies": {
-    "@microsoft/agents-activity": "^1.8.1",
+    "@microsoft/agents-activity": "^1.10.2",
     "@types/express": "^5.0.6",
     "@types/node": "^26.4.0",
     "typescript": "^7.0.2"
