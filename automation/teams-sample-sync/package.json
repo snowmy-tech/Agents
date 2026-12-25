@@ -15,9 +15,9 @@
   "dependencies": {
     "@github/copilot-sdk": "1.0.7",
     "ajv": "8.20.0",
-    "fast-xml-parser": "5.12.1",
-    "minimatch": "11.0.8",
-    "semver": "7.7.4",
+    "fast-xml-parser": "5.12.2",
+    "minimatch": "11.0.10",
+    "semver": "7.8.6",
     "typescript-parser": "npm:typescript@6.0.3",
     "yaml": "2.9.0"
   },
